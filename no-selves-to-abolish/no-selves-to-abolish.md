@@ -166,7 +166,7 @@ This article benefitted from the suggestions and critiques of afropessimists fro
 
 [^12]: To destitute an order of relations is first of all to deprive it of any relevance, to strip it of any significance. However, far from a strictly negative project, destitution is inseparable from the positive elaboration of a new *evaluation of the important and the interesting*, *the alluring and the repugnant, the tolerable and the intolerable*. Although such a process must inevitably originate in the frontal negation of an insurrectional sequence deposing the forces of order and immobilising the infrastructure of the economy, it can ultimately be 'fulfilled' only *through* the elaboration of a divergent mode of living itself, one shot through with an *anomic* [i.e. law-less] *idea of happiness.* On anomic fulfilment, see Giorgio Agamben, *The Use of Bodies* (forthcoming in English).
 
-[^13]: Sky Palace, 'To be liberated from them or through them -- a call for a new approach', in *LIES: A Journal of Materialist Feminism,* Vol. 1. http://liesjournal.net
+[^13]: Sky Palace, 'To be liberated from them or through them --- a call for a new approach', in *LIES: A Journal of Materialist Feminism,* Vol. 1. http://liesjournal.net
 
 [^14]: *Queer Ultraviolence, a Bash Back! Anthology,* (San Francisco: Ardent Press), 2012, 285.
 

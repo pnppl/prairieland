@@ -1,6 +1,8 @@
-[text (md)]
+[text (md)] · PDF: [screen] · [print]
 
   [text (md)]: open-propositions-for-a-strategic-madness.md
+  [screen]: open-propositions-for-a-strategic-madness.pdf
+  [print]: open-propositions-for-a-strategic-madness_print-letter.pdf
 
 
 # Open propositions for a strategic madness Sasha Durakov Warren · May 23, 2021

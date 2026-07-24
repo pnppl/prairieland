@@ -49,7 +49,7 @@ Above all, be safe, be free, and dream dangerously.
 
 Homes not Jails is a consensus-based collective of squatters and squat supporters. Our goal to open as much vacant housing as possible and to keep it open as long as we can. Homes Not Jails is also a place for organzing and mutual aid among squatters and housing justice advocates in San Francisco. We actively fight to make our space inclusive and safer for everybody and combat oppression in all its forms.
 
-Twenty years after its formation in 1992, circumstances have gotten worse and not better. In 2000, the U.S. Census Bureau recorded 16,827 vacant housing units in San Francisco. By 2010, that number had doubled to more than 31,000. Government and the real estate industry demonstrate their willingness to continue profiting off the hardships of everyday people -- making it incumbent on us to take direct action to provide housing for ourselves. Homes Not Jails uses a two-pronged strategy for fighting back:
+Twenty years after its formation in 1992, circumstances have gotten worse and not better. In 2000, the U.S. Census Bureau recorded 16,827 vacant housing units in San Francisco. By 2010, that number had doubled to more than 31,000. Government and the real estate industry demonstrate their willingness to continue profiting off the hardships of everyday people --- making it incumbent on us to take direct action to provide housing for ourselves. Homes Not Jails uses a two-pronged strategy for fighting back:
 
 
 ### Squatting
