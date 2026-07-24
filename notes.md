@@ -97,7 +97,7 @@
 				- done
 				- https://illwill.com/print/on-the-black-leadership-and-other-white-myths
 			- hacking the suburbs - in conversation with partisan gardens? (compare to fb-pile)
-				- need pdf. is it really just a podcast transcript?
+				- correspondent got me the PDF! sadly it does not have any text layers, so the deimposed copy is suboptimal
 				- https://www.partisangardens.org/podcast/february-2022-retrosuburbia-with-david-holmgren%ef%bf%bc/
 				- https://territories.substack.com/p/hacking-the-suburbs
 			- no selves to abolish
@@ -168,7 +168,7 @@
 				- https://theanarchistlibrary.org/library/aviv-etrebilal-butterflies-polyamory-and-ideology
 				- https://zinelibrary.org/butterflies-polyamory-ideology.html
 			- Open propositions for a strategic madness
-				- put it up but still need pdf
+				- correspondent made a PDF!
 				- https://nitter.poast.org/EmmaGoldmanBCTX/status/1861437010637897731#m
 				- https://web.archive.org/web/20210624090104/https://www.unsoundmind.org/post/open-propositions-for-a-strategic-madness
 				- https://ofunsoundmind.substack.com/p/open-propositions-for-a-strategic
