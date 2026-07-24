@@ -175,9 +175,9 @@ The good news is, if you've followed the instructions, ***there's no medical way
 
 ## After Your Abortion
 
-![First five days: no tampons or vibrators. Three weeks later: pregnancy test. When you're ready: birth control pills and condoms.]
+![First five days: no tampons or dildos. Three weeks later: pregnancy test. When you're ready: birth control pills and condoms.]
 
-  [First five days: no tampons or vibrators. Three weeks later: pregnancy test. When you're ready: birth control pills and condoms.]: img/AfterAbortion-1024x512.jpg
+  [First five days: no tampons or dildos. Three weeks later: pregnancy test. When you're ready: birth control pills and condoms.]: img/AfterAbortion-1024x512.jpg
 
 Don't put anything in your vagina for five days after your abortion --- that means no tampons, sex toys, fingers, or penises. You should also avoid intense physical activity. You can expect to bleed as though you're having your period for anywhere from a few days to a few weeks after you take the pills. After four weeks, take a pregnancy test to make sure the abortion was complete (earlier than four weeks, and you may get a false positive).
 
